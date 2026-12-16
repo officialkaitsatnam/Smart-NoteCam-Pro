@@ -8,3 +8,6 @@ Validation: source and XML inspection only; no Android SDK/device build performe
 
 ## V2.0 layout update
 Camera captures are center-cropped to selected ratio after EXIF-aware ImageDecoder decoding. Originals remain in the Originals folder. Default 16:9 landscape / 9:16 portrait; JPEG 95%. Photo settings also offers 4:3 and original ratio. Imported photos retain original dimensions. Watermark remains bottom-right and shrinks to avoid the bottom-left stamp. Imported and changed capture details retain visible disclosure. Uses existing system camera, not CameraX; flash and camera selection remain in the system camera. Build and device tests required.
+
+## V3.0
+CameraX live camera, live GPS (15-second freshness limit), time, note and SmartCam overlay. Capture returns to existing editor. Original camera ratio uses 4:3 request. No last-photo thumbnail yet. Build and device testing required; not compiled in this environment.

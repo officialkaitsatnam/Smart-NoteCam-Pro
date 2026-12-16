@@ -1,4 +1,5 @@
 package com.kait.smartnotecam;
+import android.app.AlertDialog;
 import android.Manifest;import android.content.*;import android.content.pm.PackageManager;import android.graphics.*;import android.location.*;import android.os.*;import android.provider.MediaStore;import android.view.*;import android.widget.*;import androidx.activity.ComponentActivity;import androidx.camera.core.*;import androidx.camera.lifecycle.ProcessCameraProvider;import androidx.camera.view.PreviewView;import androidx.core.content.ContextCompat;import java.util.*;import java.text.SimpleDateFormat;
 public class LiveCameraActivity extends ComponentActivity implements LocationListener {
  FrameLayout root; PreviewView view; Stamp stamp; ImageCapture capture; ProcessCameraProvider provider; LocationManager lm; Location fix; Handler handler=new Handler(Looper.getMainLooper()); String note=""; int ratio, facing=CameraSelector.LENS_FACING_BACK,flash=ImageCapture.FLASH_MODE_AUTO; boolean busy=false; Button shutter; OrientationEventListener orientation; int rotation=Surface.ROTATION_0;
